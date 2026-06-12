@@ -1,7 +1,9 @@
 # Agent AI Learning Project
 
 ## Setup (one time)
-1. Put your API keys in `secrets.env` (NVIDIA_API_KEY required; TAVILY_API_KEY for the docgen agent).
+1. Copy `secrets.env.example` to `secrets.env` and fill in your API keys
+   (NVIDIA_API_KEY required; TAVILY_API_KEY for the docgen agent).
+   `secrets.env` is gitignored — your keys never leave your machine.
 2. From this folder:
    ```
    python -m venv .venv
