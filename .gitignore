@@ -9,5 +9,6 @@ secrets.env
 __pycache__/
 *.pyc
 
-# Generated output
+# Generated output (curated copies live in examples/)
 module1/report.md
+risk_agent/report.md

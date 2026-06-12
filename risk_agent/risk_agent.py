@@ -1,11 +1,8 @@
-"""RiskAnalyst agent — YOUR TASK: assemble it, mirroring module1/docgen_agent.py.
+"""RiskAnalyst agent: produces a descriptive Bitcoin & gold risk report.
 
-Steps:
-  1. Create the llm (ChatOpenAI pointing at NVIDIA's API)
-  2. List your tools (from my_tools.py; you can also reuse search_tavily later)
-  3. Write the system prompt (identity, tool rules, risk bands, output format,
-     and the "descriptive not predictive" rule)
-  4. agent = create_agent(...)
+Assembles the model (Nemotron via NVIDIA API), the get_price_history tool,
+and a system prompt that fixes the risk methodology (range relative to
+current price -> LOW/MEDIUM/HIGH) and the output format.
 """
 
 import os
