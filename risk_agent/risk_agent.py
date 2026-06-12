@@ -13,7 +13,7 @@ import os
 from langchain.agents import create_agent
 from langchain_openai import ChatOpenAI
 
-from my_tools import get_bitcoin_price, get_gold_price, get_price_history
+from my_tools import get_price_history
 
 API_KEY = os.environ["NVIDIA_API_KEY"]
 MODEL_URL = "https://integrate.api.nvidia.com/v1"
