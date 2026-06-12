@@ -1,0 +1,6 @@
+langchain>1,<2
+langchain-openai>1,<2
+openai
+tavily-python~=0.7.19
+python-dotenv
+httpx

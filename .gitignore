@@ -1,0 +1,13 @@
+# Secrets — never commit API keys
+secrets.env
+*.env
+
+# Virtual environment
+.venv/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Generated output
+module1/report.md
