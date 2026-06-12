@@ -15,7 +15,11 @@ async def main():
         {"role": "user", "content": "Give me today's Bitcoin and gold risk report."}
     ]}
     state = await agent.ainvoke(state)
-    print(state["messages"][-1].content)
+    
+    report = state["messages"][-1].content
+    print(report)
+    Path(__file__).with_name("report.md").write_text(report, encoding="utf-8")
+    print("\n--- Report saved to report.md ---")
 
 
 if __name__ == "__main__":
