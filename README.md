@@ -103,6 +103,15 @@ python run_risk.py
 
 The report prints to the terminal and is saved as `risk_agent/report.md`.
 
+## Checking the reports
+
+`risk_agent/eval.py` checks a saved report against the agent's rules (under
+300 words, disclaimer included) and tests the LOW/MEDIUM/HIGH formula.
+It needs no API key: `python risk_agent/eval.py`
+
+It does not yet compare the labels in the report with the formula. That is the
+next step. Built with help from Claude.
+
 ## Repository layout
 
 ```
