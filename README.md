@@ -70,7 +70,7 @@ The final prompt fixes all of it with explicit rules:
 | Under 300 words + disclaimer | rambling, unlabeled advice |
 
 Same code, same model, same data — the behavior difference comes entirely from
-the prompt. See the commit history for the full evolution.
+the prompt.
 
 ## Design decisions and limitations
 
